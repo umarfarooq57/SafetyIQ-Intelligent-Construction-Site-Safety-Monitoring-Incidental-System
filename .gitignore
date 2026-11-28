@@ -1,0 +1,42 @@
+﻿# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Large local assets — never push these
+temp_video/
+frontend/public/*.mp4
+backend/chroma_store/
+
+# ML model weights (large, regenerate/download separately)
+ml_training/models/*.pt
+
+# Env/secrets
+.env
+backend/.env
+
+# Editor/OS
+.vscode/
+.DS_Store
+
+# Root-level accidental install
+node_modules/
+
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+.env.*
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
